@@ -34,6 +34,9 @@ video + a .poster { display: none }
 .quick-guide ol { margin: 0 0 12px; padding-left: 1.5em }
 .quick-guide li + li { margin-top: 6px }
 .quick-guide p { margin: 10px 0 }
+#HCB_comment_box textarea { width: 100%; min-height: 6rem }
+#HCB_comment_box input, #HCB_comment_box textarea { max-width: 100%; font: inherit }
+#HCB_comment_box .comment { overflow-wrap: anywhere }
 </style>
 </head>
 <main>
@@ -74,6 +77,23 @@ video + a .poster { display: none }
   <a href="screenshots/07_ko.jpg"><img src="screenshots/07_ko.jpg" width="1080" height="2340" loading="lazy" alt="선택한 앱의 알림을 깜박임으로 표시"></a>
   <a href="screenshots/08_ko.jpg"><img src="screenshots/08_ko.jpg" width="1080" height="2340" loading="lazy" alt="길게 눌러 여는 플로팅 버튼 메뉴"></a>
 </div>
+<section aria-labelledby="board-title">
+  <h2 id="board-title">자유게시판</h2>
+  <p>로그인 없이 앱 사용 후기나 질문을 남겨 주세요. 작성한 글은 누구나 볼 수 있습니다.</p>
+  <div id="HCB_comment_box">게시판을 불러오는 중입니다.</div>
+</section>
+<script>
+window.hcb_user = {
+  PAGE: 'https://songyoungtai.github.io/tapswitch/',
+  comments_header: '', name_label: '닉네임 (선택)', content_label: '글 내용',
+  submit: '글 올리기', add: '글쓰기', again: '새 글 쓰기', anonymous: '익명',
+  no_comments_msg: '아직 작성된 글이 없습니다.', admin_link: '', logout_link: '',
+  msg_thankyou: '글을 올렸습니다.', err_comment_empty: '내용을 입력해 주세요.',
+  err_too_frequent: '잠시 후 다시 작성해 주세요.', add_image: '사진 첨부',
+  flag: '신고', like: '좋아요', said: '', RELATIVE_DATES: false
+};
+</script>
+<script defer src="https://www.htmlcommentbox.com/jread?page=https%3A%2F%2Fsongyoungtai.github.io%2Ftapswitch%2F&amp;opts=278&amp;num=10" onerror="document.getElementById('HCB_comment_box').textContent='게시판을 불러오지 못했습니다. 잠시 후 다시 열어 주세요.'"></script>
 </main>
 <script>
 const playLink = document.getElementById('play-store-link');
